@@ -1,10 +1,10 @@
-[![Finidi — Code. Design. Create. Pixels.](assets/finidi.png)](https://itsfinidi.github.io/)
+[![Finidi — Code. Design. Create. Pixels.](assets/finidi.png)](https://itsfinidi.com/)
 
 ## Hi, I’m Finidi.
 
 I build interactive maps, tiny cities and tools for developers. I also design visual identities and make videos. My favorite part of a project is finding the small detail that makes someone want to explore.
 
-**[Portfolio](https://itsfinidi.github.io/en/)** · [Blog](https://itsfinidi.github.io/en/blog/) · [X](https://x.com/itsfinidi) · [En español](https://itsfinidi.github.io/es/) · **[Let’s talk](https://itsfinidi.github.io/en/contact/)**
+**[Portfolio](https://itsfinidi.com/en/)** · [Blog](https://itsfinidi.com/en/blog/) · [X](https://x.com/itsfinidi) · [En español](https://itsfinidi.com/es/) · **[Let’s talk](https://itsfinidi.com/en/contact/)**
 
 ### Selected work
 
@@ -30,9 +30,9 @@ I build interactive maps, tiny cities and tools for developers. I also design vi
 ### From the blog
 
 <!-- feed -->
-- <a href="https://itsfinidi.github.io/en/blog/voxel-studio/">Donostia after dark</a>
-- <a href="https://itsfinidi.github.io/en/blog/opencode-tidy/">Hiding isn’t deleting</a>
-- <a href="https://itsfinidi.github.io/en/blog/29n/">How big is a vote on a map?</a>
+- <a href="https://itsfinidi.com/en/blog/voxel-studio/">Donostia after dark</a>
+- <a href="https://itsfinidi.com/en/blog/opencode-tidy/">Hiding isn’t deleting</a>
+- <a href="https://itsfinidi.com/en/blog/29n/">How big is a vote on a map?</a>
 
 ---
 

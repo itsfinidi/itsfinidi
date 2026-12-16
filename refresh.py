@@ -14,7 +14,8 @@ def render(repos, feed):
     for item in ET.fromstring(feed).findall("channel/item"):
         url = item.findtext("link", "")
         title = item.findtext("title", "").strip()
-        if title and re.fullmatch(r"https://itsfinidi\.github\.io/en/blog/[\w-]+/", url):
+        if title and re.fullmatch(r"https://itsfinidi\.(?:github\.io|com)/en/blog/[\w-]+/", url):
+            url = url.replace("https://itsfinidi.github.io/", "https://itsfinidi.com/")
             posts.append(f'- <a href="{url}">{escape(title)}</a>')
         if len(posts) == 3:
             break
