@@ -34,7 +34,7 @@ if __name__ == "__main__":
         if len(batch) < 100:
             break
         page += 1
-    with urlopen("https://itsfinidi.github.io/en/blog/rss.xml", timeout=20) as response:
+    with urlopen("https://itsfinidi.com/en/blog/rss.xml", timeout=20) as response:
         block = render(repos, response.read())
     path = Path(__file__).with_name("README.md")
     before, rest = path.read_text().split("<!-- feed -->")
