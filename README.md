@@ -36,5 +36,5 @@ I build interactive maps, tiny cities and tools for developers. I also design vi
 
 ---
 
-**17** public repositories · **5** stars received
+**17** public repositories · **7** stars received
 <!-- /feed -->
